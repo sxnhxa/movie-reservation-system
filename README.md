@@ -1,5 +1,9 @@
 # 🎬 Movie Reservation System
 
+<p align="center"><img src="images/demo.png" width="700" alt="실행 화면 — 상영 목록 & 좌석 선택" /></p>
+
+> 실행 화면 — 상영 목록 & 좌석 선택
+
 Kotlin으로 구현한 **콘솔 기반 영화 예매 시스템**입니다.
 객체지향 설계 원칙(계층 분리, 책임 분리)을 적용해 도메인·서비스·저장소·정책·UI 계층으로 구조화했습니다.
 
