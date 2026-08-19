@@ -28,4 +28,4 @@ src/com/team8/movie/
 ## ▶️ 실행 방법
 IntelliJ IDEA에서 열고 `ui/MainMenuUI.kt`의 `main` 함수를 실행하세요.
 
-> 한성대학교 객체지향 프로그래밍 팀 프로젝트 (Team 8)
+> 한성대학교 객체지향 프로그래밍 팀 프로젝트 
